@@ -49,6 +49,8 @@ export interface FItem {
   /** 장르 (EDC처럼 장르를 보여 주는 페스티벌만). verified = 확인, inferred = 무대 등으로 추정 */
   genre?: string;
   genreConf?: "verified" | "inferred";
+  /** 공연 시간이 아직 발표되지 않음 (라인업·무대만 나온 페스티벌, 예: EDC Thailand). 시간 자리에 TBA 가 나온다 */
+  tba?: boolean;
 }
 
 export function t2m(s: string): number {
@@ -61,6 +63,7 @@ export function fmt(m: number): string {
 }
 
 export function timeText(it: FItem): string {
+  if (it.tba) return "TBA";
   return fmt(it.s) + (it.open ? " –" : "–" + fmt(it.e));
 }
 

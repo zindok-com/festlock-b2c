@@ -842,3 +842,54 @@ html[data-fest="vac"] .sheet .art .g{color:var(--accent);font-weight:800}
 .zon[data-ct="duo"] .blk.b2b{--cap-h:60px}
 .zon[data-ct="duo"] .blk.b2b.long{--cap-h:72px}
 .zon[data-ct="duo"] .blk.b2b .cut{right:50%;transform:translateX(50%);bottom:var(--cap-h);height:min(calc(100% - var(--cap-h) - 20px),260px);max-width:96%;object-position:center bottom}
+
+/* ===== EDC THAILAND 2026: 포스터 테마(보라·마젠타 바탕 · 라임·시안 글자) + 시간 없는 라인업 고르기 (EdcThPage.tsx) ===== */
+html:root[data-fest="edcth"]{
+  --bg:#150630;--panel:#220c48;--line:rgba(210,180,255,.16);
+  --tx:#f5eeff;--tx2:#bba7e6;--off-bg:rgba(24,8,52,.9);--off-tx:#a996d4;
+  --ink:#14062b;--accent:#c8ff3a;--bar:rgba(18,6,40,.96);
+  color-scheme:dark;
+}
+html[data-fest="edcth"] body{background:#150630}
+html[data-fest="edcth"] body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(70% 30% at 50% 0%,rgba(70,120,255,.42),transparent 72%),
+    radial-gradient(80% 40% at 50% 45%,rgba(255,60,170,.22),transparent 72%),
+    radial-gradient(90% 40% at 50% 110%,rgba(255,150,40,.2),transparent 70%),
+    #150630;
+}
+html[data-fest="edcth"] .btn.main{background:linear-gradient(90deg,#c8ff3a,#46e6ff);color:#14062b}
+html[data-fest="edcth"] .seg button[aria-pressed="true"]{background:#f5eeff;color:#14062b}
+html[data-fest="edcth"] .seg.opts button[aria-pressed="true"]{background:#c8ff3a;color:#14062b}
+html[data-fest="edcth"] .drop-play{background:#c8ff3a;color:#14062b}
+html[data-fest="edcth"] .sheet .art .g{color:var(--accent);font-weight:800}
+.edth .brand b{color:#ff4fd8}
+.edth .zon-head .fx-thumb{box-shadow:0 0 0 2px #46e6ff,5px 6px 0 rgba(255,79,216,.45)}
+.edth .zon-when{color:#c8ff3a}
+.edth .hero h1.zon-logo{font-size:clamp(30px,10vw,46px);line-height:.95;letter-spacing:.01em;background:linear-gradient(90deg,#c8ff3a,#46e6ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #1a0638) drop-shadow(0 0 14px rgba(255,79,216,.5))}
+.edth .hero h1.zon-logo span{display:block;font-size:.62em;background:none;-webkit-text-fill-color:#ffe14d;color:#ffe14d}
+.edth .sticky{background:rgba(21,6,48,.3);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+
+/* 무대별 라인업 카드 */
+.edl{display:flex;flex-direction:column;gap:22px;padding:14px 4px 8px}
+.edl-sec{--sc:#c8ff3a;--si:#14062b}
+.edl-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 2px 10px}
+.edl-head h2{margin:0;padding:6px 12px;border-radius:999px;background:var(--sc);color:var(--si);font:900 14px/1.1 "Rubik","Noto Sans KR",sans-serif;letter-spacing:.03em}
+.edl-host{font:800 11px "Rubik",sans-serif;letter-spacing:.06em;color:var(--tx2)}
+.edl-n{margin-left:auto;min-width:24px;height:24px;padding:0 7px;border-radius:999px;display:grid;place-items:center;background:color-mix(in srgb,var(--sc) 22%,transparent);color:var(--sc);font:900 12px "Rubik",sans-serif}
+.edl-note{margin:-4px 2px 10px;font-size:12px;color:var(--tx2)}
+.edl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media (min-width:480px){.edl-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.edl-card{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:5px;padding:6px 6px 8px;border:0;border-radius:14px;background:rgba(34,12,72,.82);color:var(--tx);text-align:left;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(210,180,255,.16);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:transform .12s,box-shadow .15s,background .15s}
+.edl-card:active{transform:scale(.97)}
+.edl-card.on{background:color-mix(in srgb,var(--sc) 26%,#1a0838);box-shadow:inset 0 0 0 2px var(--sc),0 0 16px color-mix(in srgb,var(--sc) 45%,transparent)}
+.edl-card:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.edl-ph{position:relative;display:block;aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:linear-gradient(140deg,color-mix(in srgb,var(--sc) 70%,#20093e),#20093e)}
+.edl-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block;filter:grayscale(.55) brightness(.85);transition:filter .2s}
+.edl-card.on .edl-ph img{filter:none}
+.edl-ini{position:absolute;inset:0;display:grid;place-items:center;font:900 clamp(18px,6vw,28px) "Rubik",sans-serif;color:var(--si);opacity:.9}
+.edl-chk{position:absolute;top:5px;right:5px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--sc);color:var(--si);font:900 13px "Rubik",sans-serif;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.edl-nm{font:800 12.5px/1.2 "Rubik","Noto Sans KR",sans-serif;letter-spacing:.01em;word-break:break-word;overflow-wrap:anywhere}
+.edl-tag{font:700 9.5px/1.2 "Rubik",sans-serif;color:var(--tx2);letter-spacing:.03em}
+@media (prefers-reduced-motion:reduce){.edl-card,.edl-ph img{transition:none}.edl-card:active{transform:none}}

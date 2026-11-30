@@ -1,5 +1,30 @@
 [
   {
+    "slug": "edc-thailand-2026",
+    "aliases": [
+      "edc-thailand",
+      "edcth"
+    ],
+    "page": "edcth",
+    "titleKey": "f.doc.edcth",
+    "name": { "ko": "EDC THAILAND 2026", "en": "EDC THAILAND 2026", "ja": "EDC THAILAND 2026", "zh": "EDC THAILAND 2026", "zht": "EDC THAILAND 2026", "es": "EDC THAILAND 2026", "vi": "EDC THAILAND 2026", "th": "EDC THAILAND 2026", "id": "EDC THAILAND 2026" },
+    "dates": "2026.12.18 – 12.20",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "utc": 7,
+    "venue": { "ko": "태국 푸껫 · 리듬 파크", "en": "Rhythm Park, Phuket, Thailand", "ja": "タイ・プーケット · リズムパーク", "zh": "泰国普吉岛 · Rhythm Park", "zht": "泰國普吉島 · Rhythm Park", "es": "Rhythm Park, Phuket, Tailandia", "vi": "Rhythm Park, Phuket, Thái Lan", "th": "ริธึ่มพาร์ค ภูเก็ต", "id": "Rhythm Park, Phuket, Thailand" },
+    "ready": true,
+    "color": "#c8ff3a",
+    "color2": "#ff4fd8",
+    "thumb": "/poster/edcth-key.webp",
+    "posters": [{ "src": "/poster/edcth-key.webp", "key": "f.posterKey" }],
+    "og": {
+      "title": "EDC THAILAND 2026 라인업 | FestLock",
+      "desc": "무대 6곳 · 127팀 라인업을 날짜·무대별로 한눈에. 보고 싶은 DJ를 골라 내 라인업 배경화면으로 저장하세요. 12.18 – 20 푸껫 리듬 파크",
+      "img": "/og/edcth.jpg"
+    }
+  },
+  {
     "slug": "tomorrowland-thailand-2026",
     "aliases": [
       "tomorrowland-thailand",

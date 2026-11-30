@@ -9,6 +9,7 @@ import { ZonPage } from "./ZonPage";
 import { UtwPage } from "./UtwPage";
 import { TmlPage } from "./TmlPage";
 import { VacPage } from "./VacPage";
+import { EdcThPage } from "./EdcThPage";
 
 export const PAGES: Record<string, ComponentType> = {
   edc: App,
@@ -19,4 +20,5 @@ export const PAGES: Record<string, ComponentType> = {
   utw: UtwPage,
   tml: TmlPage,
   vac: VacPage,
+  edcth: EdcThPage,
 };

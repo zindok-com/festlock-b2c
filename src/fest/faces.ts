@@ -11,7 +11,7 @@ const NO_PHOTOS = new Set<string>([]);
  * 자기 폴더에는 사진이 아직 없고, 다른 페스티벌에 이미 올라간 같은 아티스트 사진만 다시 쓰는 페스티벌 (faceAlias.ts).
  * 자기 폴더(faces-src/<fest> → scripts/upload-faces.mjs)에 사진을 올리면 여기서 해당 페스티벌을 빼면 된다.
  */
-const ALIAS_ONLY = new Set<string>(["tml", "vac"]);
+const ALIAS_ONLY = new Set<string>(["tml", "vac", "edcth"]);
 
 /**
  * 사진을 바꿔서 같은 이름으로 다시 올렸을 때 올리는 번호. 주소 뒤에 ?v=번호가 붙어서

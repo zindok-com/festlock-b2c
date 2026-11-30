@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-11-22T11:35:12.317Z",
+  "exportedAt": "2026-11-28T14:22:42.345Z",
   "festivals": {
     "edc-korea-2026": {
       "kream": {
@@ -15,6 +15,15 @@
         "videoId": "BkLtCsNrP30",
         "start": 0,
         "end": 3584,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "subtronics": {
+        "videoId": "-A-XIBMDgj0",
+        "start": 0,
+        "end": 4194,
         "kind": "live",
         "label": "drop",
         "source": "artist",
@@ -57,6 +66,16 @@
         "full": true,
         "trackTitle": "02:32 – Coone & Brennan Heart – Fight for Something (Her Voice Edit)"
       },
+      "coone": {
+        "videoId": "fsHgYLT_FCc",
+        "start": 0,
+        "end": 3484,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "Coone & Nolz - Warrior Cry"
+      },
       "idemi": {
         "videoId": "24rkTQth9bU",
         "start": 4089.1,
@@ -82,6 +101,16 @@
         "label": "drop",
         "source": "artist",
         "full": true
+      },
+      "tiesto": {
+        "videoId": "kG0SVvz9e-g",
+        "start": 0,
+        "end": 5309,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "Tiësto ft. Olivia Sebastianelli - Don't Lose Your Head"
       },
       "level-up": {
         "videoId": "uYLk84L1-Cs",
@@ -1255,6 +1284,867 @@
         "full": true
       }
     },
+    "edc-thailand-2026": {
+      "above-and-beyond": {
+        "videoId": "eZL4AgKNvVI",
+        "start": 0,
+        "end": 3648,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "Above & Beyond - Stepping In"
+      },
+      "charlotte-de-witte": {
+        "videoId": "uMgz40hvySQ",
+        "start": 0,
+        "end": 3571,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "dom-dolla": {
+        "videoId": "4Lqyh7cWRxQ",
+        "start": 0,
+        "end": 7334,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "funk-tribu": {
+        "videoId": "cmUov7X5Pjc",
+        "start": 0,
+        "end": 3352,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "hanky": {
+        "videoId": "M0kgGTBjFzA",
+        "start": 0,
+        "end": 3028,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "sabai": {
+        "videoId": "WgrjwR0Qvr8",
+        "start": 0,
+        "end": 3585,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "wujackers": {
+        "videoId": "hETN3BA-eXc",
+        "start": 0,
+        "end": 4950,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "andy-c": {
+        "videoId": "23Oh1LHavuE",
+        "start": 0,
+        "end": 3485,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "atliens": {
+        "videoId": "wdOe276EGz8",
+        "start": 0,
+        "end": 2219,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "dennett": {
+        "videoId": "a5B-iSl2hF0",
+        "start": 0,
+        "end": 4162,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "kamiko": {
+        "videoId": "55ri1HB25N8",
+        "start": 0,
+        "end": 3343,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "T & Sugah - Throw It Back W// MXTR - Bounce"
+      },
+      "leveltronics": {
+        "videoId": "L_jPamyDYMo",
+        "start": 0,
+        "end": 30,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist"
+      },
+      "peekaboo": {
+        "videoId": "zdP2u688G-Q",
+        "start": 0,
+        "end": 4236,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "and-friends": {
+        "videoId": "iFXoKUHqHWE",
+        "start": 0,
+        "end": 4480,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "ana-rova": {
+        "videoId": "oqf5AdOruAk",
+        "start": 0,
+        "end": 2708,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "Victor Alc - Sudamérica"
+      },
+      "baggi": {
+        "videoId": "1AGApdr1Nzg",
+        "start": 0,
+        "end": 10180,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "camelphat": {
+        "videoId": "Q-gTWjK62vw",
+        "start": 0,
+        "end": 7280,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "vintage-culture": {
+        "videoId": "TDuFnUAo4II",
+        "start": 0,
+        "end": 12492,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "whomadewho": {
+        "videoId": "XobNGOQw7hI",
+        "start": 0,
+        "end": 30,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist"
+      },
+      "jackie-hollander": {
+        "videoId": "rCzMyJtPPT0",
+        "start": 0,
+        "end": 7820,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "korolova": {
+        "videoId": "BdmIDKUvlDQ",
+        "start": 0,
+        "end": 5391,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "kream": {
+        "videoId": "kM7iuhXXaZg",
+        "start": 1262.8,
+        "end": 1292.8,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist"
+      },
+      "odd-mob": {
+        "videoId": "-cUQkKoDkZA",
+        "start": 0,
+        "end": 7212,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "omnom": {
+        "videoId": "cMeZhxoi9RA",
+        "start": 0,
+        "end": 6450,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "barbara-lago": {
+        "videoId": "iU3U7gdgNg0",
+        "start": 0,
+        "end": 3537,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "jwp": {
+        "videoId": "2MP0bF9ayjs",
+        "start": 0,
+        "end": 3712,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "peterblue": {
+        "videoId": "SKSp6l5F7Fs",
+        "start": 0,
+        "end": 3211,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "pnny-collective": {
+        "videoId": "Yuz1Vy1GwN4",
+        "start": 0,
+        "end": 3199,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "hi3nd": {
+        "videoId": "jVr5Ugkw4WU",
+        "start": 0,
+        "end": 4100,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "l33": {
+        "videoId": "2-RYBO8oo4A",
+        "start": 0,
+        "end": 3209,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "sean-fortune": {
+        "videoId": "m0YLvFdHB8E",
+        "start": 0,
+        "end": 4361,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "alleycvt": {
+        "videoId": "oEkQ6gU3VFs",
+        "start": 0,
+        "end": 4428,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "am-not-joy": {
+        "videoId": "yscgmdQunIc",
+        "start": 0,
+        "end": 4542,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "james-hype": {
+        "videoId": "dmhUJYEdkKo",
+        "start": 0,
+        "end": 3508,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "kaskade": {
+        "videoId": "l5wro3bMZWc",
+        "start": 0,
+        "end": 4065,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "martin-garrix": {
+        "videoId": "sqxFW3RXGdo",
+        "start": 0,
+        "end": 3541,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "mau-p": {
+        "videoId": "wxKkaBoEWCk",
+        "start": 1932.7,
+        "end": 1962.7,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist"
+      },
+      "subtronics": {
+        "videoId": "-A-XIBMDgj0",
+        "start": 0,
+        "end": 4194,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "i-hate-models": {
+        "videoId": "zMW5SQPS1cY",
+        "start": 0,
+        "end": 5426,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "jaidee": {
+        "videoId": "eBkx2FWEHlE",
+        "start": 0,
+        "end": 2958,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "kanine-b2b-sota": {
+        "videoId": "ubnIR93S_9Y",
+        "start": 0,
+        "end": 3454,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "restricted": {
+        "videoId": "TxCMRS23Dy8",
+        "start": 0,
+        "end": 3439,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "turbulences": {
+        "videoId": "xkOjpytBpEY",
+        "start": 0,
+        "end": 3933,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "taiki-nulight": {
+        "videoId": "SrPfRgitY_w",
+        "start": 0,
+        "end": 3503,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "afem-syko-b2b-funk-tribu": {
+        "videoId": "cmUov7X5Pjc",
+        "start": 0,
+        "end": 3352,
+        "kind": "live",
+        "label": "drop",
+        "source": "member",
+        "full": true,
+        "sourceArtistId": "funk-tribu"
+      },
+      "horsegiirl": {
+        "videoId": "ZMp18QNruDU",
+        "start": 0,
+        "end": 3419,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "nakadia": {
+        "videoId": "H2PwRN5tx4U",
+        "start": 0,
+        "end": 3756,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "supergloss": {
+        "videoId": "GCZXLnzEoWM",
+        "start": 0,
+        "end": 3408,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "vtss": {
+        "videoId": "-q-A8-PvsMQ",
+        "start": 0,
+        "end": 5364,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "alpha-9": {
+        "videoId": "Uj4ran53uhk",
+        "start": 0,
+        "end": 3618,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "andrew-rayel": {
+        "videoId": "YKYSeJEwzFQ",
+        "start": 0,
+        "end": 3567,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "daxson": {
+        "videoId": "icG-LihxhMg",
+        "start": 0,
+        "end": 3585,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "1. The Temple of Time Intro: Atom Clock"
+      },
+      "giuseppe-ottaviani": {
+        "videoId": "jpsXS2mpO-M",
+        "start": 0,
+        "end": 4446,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "hannah-laing": {
+        "videoId": "r70y1qY3Lk4",
+        "start": 0,
+        "end": 4336,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "marlo": {
+        "videoId": "ieDJyJRuSMo",
+        "start": 0,
+        "end": 3581,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "paul-van-dyk": {
+        "videoId": "fhIZ2NKiSAk",
+        "start": 0,
+        "end": 8172,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "alex-wann": {
+        "videoId": "KkdKceMK6P0",
+        "start": 0,
+        "end": 5035,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "chasewest": {
+        "videoId": "ARbPItIGmEc",
+        "start": 0,
+        "end": 5111,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "gudfella": {
+        "videoId": "vj8QqgNrq2U",
+        "start": 0,
+        "end": 5460,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "omri": {
+        "videoId": "Zc5_BHxnp2M",
+        "start": 0,
+        "end": 7420,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "rafael": {
+        "videoId": "8iAqhdSixmI",
+        "start": 0,
+        "end": 8533,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "certified": {
+        "videoId": "TOiUBDjO9Yk",
+        "start": 0,
+        "end": 3063,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "fazad": {
+        "videoId": "3ccbnOBF5x4",
+        "start": 0,
+        "end": 2839,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "sam-linden": {
+        "videoId": "gosHy0cnpj8",
+        "start": 0,
+        "end": 1271,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "carta": {
+        "videoId": "omf-wsbCCtA",
+        "start": 0,
+        "end": 3474,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "Justice & Tame Impala - Neverender (Original Mix) [Genesis]  - https://link.seeqnc.io/mryt8s3t"
+      },
+      "dj-snake": {
+        "videoId": "_avnE43NrN8",
+        "start": 0,
+        "end": 3587,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "green-velvet-b2b-steve-angello": {
+        "videoId": "5AdQy7lCbN0",
+        "start": 0,
+        "end": 3622,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "juntaro": {
+        "videoId": "Mtx0nDYg0pI",
+        "start": 0,
+        "end": 5049,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "miss-monique": {
+        "videoId": "zyVt-pTgqa4",
+        "start": 0,
+        "end": 5270,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "worship": {
+        "videoId": "hAQlETXIc-Y",
+        "start": 0,
+        "end": 3614,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "hamdi": {
+        "videoId": "TXFggcNJzMs",
+        "start": 0,
+        "end": 3737,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "max-styler": {
+        "videoId": "98PbnkVqv1s",
+        "start": 0,
+        "end": 5400,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "osmosis-jones": {
+        "videoId": "7BOum9krRdU",
+        "start": 0,
+        "end": 3577,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "roz": {
+        "videoId": "WVzqS_R6-uk",
+        "start": 0,
+        "end": 4371,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "sofi-tukker": {
+        "videoId": "o1hV2yQa2GY",
+        "start": 0,
+        "end": 5230,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "tiesto": {
+        "videoId": "kG0SVvz9e-g",
+        "start": 0,
+        "end": 5309,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "Tiësto ft. Olivia Sebastianelli - Don't Lose Your Head"
+      },
+      "dean-turnley": {
+        "videoId": "XZW40jzZIvk",
+        "start": 0,
+        "end": 3548,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "fifi": {
+        "videoId": "NVzyEb7-Vdw",
+        "start": 0,
+        "end": 3730,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "jamie-jones": {
+        "videoId": "rVMMBbi3Asc",
+        "start": 0,
+        "end": 7295,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "loco-dice": {
+        "videoId": "sNO4AmU8V5U",
+        "start": 0,
+        "end": 5487,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "omar-plus": {
+        "videoId": "KUd92CHa_VU",
+        "start": 3688,
+        "end": 3718,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist"
+      },
+      "anderex": {
+        "videoId": "bsDZGg55NgM",
+        "start": 0,
+        "end": 2700,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "coone": {
+        "videoId": "fsHgYLT_FCc",
+        "start": 0,
+        "end": 3484,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "Coone & Nolz - Warrior Cry"
+      },
+      "da-tweekaz": {
+        "videoId": "1fwNEc2OxaU",
+        "start": 0,
+        "end": 4204,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "darren-styles": {
+        "videoId": "ju7i2bkaii8",
+        "start": 0,
+        "end": 3417,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "lil-texas": {
+        "videoId": "9WsxwCAvpek",
+        "start": 0,
+        "end": 3611,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "showtek": {
+        "videoId": "HFIt3oOUXQ0",
+        "start": 0,
+        "end": 3630,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "sickmode": {
+        "videoId": "PJUPwtAYLzs",
+        "start": 0,
+        "end": 1732,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true,
+        "trackTitle": "01:40 - Sickmode & Krowdexx - Noisemakers Intro"
+      },
+      "sihk": {
+        "videoId": "-C5dUFxIdK8",
+        "start": 0,
+        "end": 3847,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "bella-claxton-b2b-kyle-starkey": {
+        "videoId": "yJ3C6GwNPbs",
+        "start": 0,
+        "end": 5434,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "clara-cuve": {
+        "videoId": "YGee7cXlNIg",
+        "start": 0,
+        "end": 7077,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "genji": {
+        "videoId": "pDhnMHErUo0",
+        "start": 0,
+        "end": 3360,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "anti-headliner": {
+        "videoId": "x48HBA6vp2g",
+        "start": 0,
+        "end": 3939,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "brenda": {
+        "videoId": "sfHXoiLmThM",
+        "start": 0,
+        "end": 3626,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "nobiblack": {
+        "videoId": "5LrbUlpVqDM",
+        "start": 0,
+        "end": 2651,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      }
+    },
     "grand-mint-festival": {
       "yeonjeong": {
         "videoId": "p44H-tMOJ-Q",
@@ -1282,10 +2172,28 @@
         "label": "drop",
         "source": "artist"
       },
+      "juntaro": {
+        "videoId": "Mtx0nDYg0pI",
+        "start": 0,
+        "end": 5049,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
       "merow": {
         "videoId": "cGJ9aAAS6Kg",
         "start": 0,
         "end": 3602,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
+      "andy-c": {
+        "videoId": "23Oh1LHavuE",
+        "start": 0,
+        "end": 3485,
         "kind": "live",
         "label": "drop",
         "source": "artist",
@@ -2631,6 +3539,15 @@
       }
     },
     "vac-2026": {
+      "dj-sally": {
+        "videoId": "Oqr7NVhoeYQ",
+        "start": 0,
+        "end": 3827,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      },
       "joa": {
         "videoId": "axAR6fJqAg0",
         "start": 1987.6,
@@ -2695,19 +3612,18 @@
         "source": "artist",
         "full": true
       },
+      "kream": {
+        "videoId": "kM7iuhXXaZg",
+        "start": 1262.8,
+        "end": 1292.8,
+        "kind": "mixset",
+        "label": "drop",
+        "source": "artist"
+      },
       "chris-lorenzo": {
         "videoId": "ZFyvcZq7iqQ",
         "start": 0,
         "end": 7117,
-        "kind": "live",
-        "label": "drop",
-        "source": "artist",
-        "full": true
-      },
-      "beltran": {
-        "videoId": "b0jGYm1KVag",
-        "start": 0,
-        "end": 3797,
         "kind": "live",
         "label": "drop",
         "source": "artist",
@@ -2802,15 +3718,6 @@
         "source": "artist",
         "full": true
       },
-      "hol": {
-        "videoId": "VEfhTggBFG4",
-        "start": 0,
-        "end": 3566,
-        "kind": "live",
-        "label": "drop",
-        "source": "artist",
-        "full": true
-      },
       "ydg": {
         "videoId": "OCp9g2cVswk",
         "start": 0,
@@ -2875,7 +3782,17 @@
         "full": true
       }
     },
-    "zonnafe-2026": {}
+    "zonnafe-2026": {
+      "juntaro": {
+        "videoId": "Mtx0nDYg0pI",
+        "start": 0,
+        "end": 5049,
+        "kind": "live",
+        "label": "drop",
+        "source": "artist",
+        "full": true
+      }
+    }
   },
   "artists": {
     "10cm-x-soran": {
@@ -3009,6 +3926,15 @@
       "label": "drop",
       "source": "artist"
     },
+    "alex-wann": {
+      "videoId": "KkdKceMK6P0",
+      "start": 0,
+      "end": 5035,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "alison-wonderland": {
       "videoId": "qtmgGEKcS8E",
       "start": 0,
@@ -3045,6 +3971,15 @@
       "source": "artist",
       "full": true
     },
+    "alpha-9": {
+      "videoId": "Uj4ran53uhk",
+      "start": 0,
+      "end": 3618,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "alves": {
       "videoId": "j1PFNCA1gyg",
       "start": 0,
@@ -3058,6 +3993,15 @@
       "videoId": "W0M7fF93CVM",
       "start": 0,
       "end": 3599,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "am-not-joy": {
+      "videoId": "yscgmdQunIc",
+      "start": 0,
+      "end": 4542,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -3090,6 +4034,34 @@
       "source": "artist",
       "full": true
     },
+    "ana-rova": {
+      "videoId": "oqf5AdOruAk",
+      "start": 0,
+      "end": 2708,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true,
+      "trackTitle": "Victor Alc - Sudamérica"
+    },
+    "and-friends": {
+      "videoId": "iFXoKUHqHWE",
+      "start": 0,
+      "end": 4480,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "anderex": {
+      "videoId": "bsDZGg55NgM",
+      "start": 0,
+      "end": 2700,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "andrea-quintero": {
       "videoId": "wmi8I2xNPW8",
       "start": 0,
@@ -3099,10 +4071,28 @@
       "source": "artist",
       "full": true
     },
+    "andrew-rayel": {
+      "videoId": "YKYSeJEwzFQ",
+      "start": 0,
+      "end": 3567,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "andromedik": {
       "videoId": "8d8PbDm7mSY",
       "start": 0,
       "end": 3541,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "andy-c": {
+      "videoId": "23Oh1LHavuE",
+      "start": 0,
+      "end": 3485,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -3121,6 +4111,15 @@
       "videoId": "8uBqXUOOTTc",
       "start": 0,
       "end": 7164,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "anti-headliner": {
+      "videoId": "x48HBA6vp2g",
+      "start": 0,
+      "end": 3939,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -3198,11 +4197,38 @@
       "label": "drop",
       "source": "artist"
     },
+    "baggi": {
+      "videoId": "1AGApdr1Nzg",
+      "start": 0,
+      "end": 10180,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "barbara-lago": {
+      "videoId": "iU3U7gdgNg0",
+      "start": 0,
+      "end": 3537,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "bassjackers": {
       "videoId": "BG3Lr9EdWVY",
       "start": 0,
       "end": 3580,
       "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "bella-claxton-b2b-kyle-starkey": {
+      "videoId": "yJ3C6GwNPbs",
+      "start": 0,
+      "end": 5434,
+      "kind": "mixset",
       "label": "drop",
       "source": "artist",
       "full": true
@@ -3296,6 +4322,15 @@
       "full": true,
       "trackTitle": "01. UNTITLED unreleased"
     },
+    "brenda": {
+      "videoId": "sfHXoiLmThM",
+      "start": 0,
+      "end": 3626,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "brennan-heart": {
       "videoId": "GUr-uosP6q0",
       "start": 0,
@@ -3377,6 +4412,16 @@
       "source": "artist",
       "full": true
     },
+    "carta": {
+      "videoId": "omf-wsbCCtA",
+      "start": 0,
+      "end": 3474,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true,
+      "trackTitle": "Justice & Tame Impala - Neverender (Original Mix) [Genesis]  - https://link.seeqnc.io/mryt8s3t"
+    },
     "cash-cash": {
       "videoId": "OOSe_Aqo-v8",
       "start": 0,
@@ -3395,6 +4440,15 @@
       "source": "artist",
       "full": true
     },
+    "certified": {
+      "videoId": "TOiUBDjO9Yk",
+      "start": 0,
+      "end": 3063,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "chantel-jeffries": {
       "videoId": "C3oYAkenwww",
       "start": 0,
@@ -3408,6 +4462,15 @@
       "videoId": "TlqineUUptE",
       "start": 0,
       "end": 3490,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "charlotte-de-witte": {
+      "videoId": "uMgz40hvySQ",
+      "start": 0,
+      "end": 3571,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -3458,6 +4521,15 @@
       "source": "artist",
       "full": true
     },
+    "clara-cuve": {
+      "videoId": "YGee7cXlNIg",
+      "start": 0,
+      "end": 7077,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "claudine": {
       "videoId": "ePC7V_4I_K8",
       "start": 0,
@@ -3495,6 +4567,16 @@
       "source": "artist",
       "full": true
     },
+    "coone": {
+      "videoId": "fsHgYLT_FCc",
+      "start": 0,
+      "end": 3484,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true,
+      "trackTitle": "Coone & Nolz - Warrior Cry"
+    },
     "cosmic-gate": {
       "videoId": "yClxCRg6b-8",
       "start": 0,
@@ -3513,6 +4595,15 @@
       "source": "artist",
       "full": true
     },
+    "darren-styles": {
+      "videoId": "ju7i2bkaii8",
+      "start": 0,
+      "end": 3417,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "david-guetta": {
       "videoId": "GSnPwle4FOE",
       "start": 3803.4,
@@ -3521,6 +4612,34 @@
       "label": "drop",
       "source": "artist",
       "trackTitle": "David Guetta & Marten Hørger, Men Machine - Engage (feat. Vitalic)"
+    },
+    "daxson": {
+      "videoId": "icG-LihxhMg",
+      "start": 0,
+      "end": 3585,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true,
+      "trackTitle": "1. The Temple of Time Intro: Atom Clock"
+    },
+    "dean-turnley": {
+      "videoId": "XZW40jzZIvk",
+      "start": 0,
+      "end": 3548,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "dennett": {
+      "videoId": "a5B-iSl2hF0",
+      "start": 0,
+      "end": 4162,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
     },
     "dennis-cruz": {
       "videoId": "c-ZznapYW7I",
@@ -3723,6 +4842,15 @@
       "source": "artist",
       "full": true
     },
+    "fazad": {
+      "videoId": "3ccbnOBF5x4",
+      "start": 0,
+      "end": 2839,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "ferry-corsten": {
       "videoId": "s37RNbAZ-rs",
       "start": 0,
@@ -3736,6 +4864,15 @@
       "videoId": "x3WsTI094t0",
       "start": 0,
       "end": 5353,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "fifi": {
+      "videoId": "NVzyEb7-Vdw",
+      "start": 0,
+      "end": 3730,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -3786,10 +4923,28 @@
       "source": "artist",
       "full": true
     },
+    "genji": {
+      "videoId": "pDhnMHErUo0",
+      "start": 0,
+      "end": 3360,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "ghost-rider": {
       "videoId": "pA6OJXO6UrU",
       "start": 0,
       "end": 3670,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "giuseppe-ottaviani": {
+      "videoId": "jpsXS2mpO-M",
+      "start": 0,
+      "end": 4446,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -3804,6 +4959,15 @@
       "source": "artist",
       "full": true,
       "trackTitle": "Intro"
+    },
+    "green-velvet-b2b-steve-angello": {
+      "videoId": "5AdQy7lCbN0",
+      "start": 0,
+      "end": 3622,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
     },
     "greg-99": {
       "videoId": "JjkfofWcfec",
@@ -3828,6 +4992,24 @@
       "start": 0,
       "end": 3600,
       "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "hamdi": {
+      "videoId": "TXFggcNJzMs",
+      "start": 0,
+      "end": 3737,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "hanky": {
+      "videoId": "M0kgGTBjFzA",
+      "start": 0,
+      "end": 3028,
+      "kind": "mixset",
       "label": "drop",
       "source": "artist",
       "full": true
@@ -3876,6 +5058,15 @@
       "source": "artist",
       "full": true
     },
+    "hi3nd": {
+      "videoId": "jVr5Ugkw4WU",
+      "start": 0,
+      "end": 4100,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "hol": {
       "videoId": "VEfhTggBFG4",
       "start": 0,
@@ -3899,6 +5090,15 @@
       "start": 0,
       "end": 4448,
       "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "horsegiirl": {
+      "videoId": "ZMp18QNruDU",
+      "start": 0,
+      "end": 3419,
+      "kind": "mixset",
       "label": "drop",
       "source": "artist",
       "full": true
@@ -3978,6 +5178,42 @@
       "start": 0,
       "end": 3776,
       "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "jackie-hollander": {
+      "videoId": "rCzMyJtPPT0",
+      "start": 0,
+      "end": 7820,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "jaidee": {
+      "videoId": "eBkx2FWEHlE",
+      "start": 0,
+      "end": 2958,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "james-hype": {
+      "videoId": "dmhUJYEdkKo",
+      "start": 0,
+      "end": 3508,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "jamie-jones": {
+      "videoId": "rVMMBbi3Asc",
+      "start": 0,
+      "end": 7295,
+      "kind": "live",
       "label": "drop",
       "source": "artist",
       "full": true
@@ -4080,6 +5316,15 @@
       "label": "drop",
       "source": "artist"
     },
+    "juntaro": {
+      "videoId": "Mtx0nDYg0pI",
+      "start": 0,
+      "end": 5049,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "juos": {
       "videoId": "cmd5pNLtUgM",
       "start": 0,
@@ -4089,11 +5334,39 @@
       "source": "artist",
       "full": true
     },
+    "jwp": {
+      "videoId": "2MP0bF9ayjs",
+      "start": 0,
+      "end": 3712,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "kaivon": {
       "videoId": "bfDoWCzFcBE",
       "start": 0,
       "end": 247,
       "kind": "topic",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "kamiko": {
+      "videoId": "55ri1HB25N8",
+      "start": 0,
+      "end": 3343,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true,
+      "trackTitle": "T & Sugah - Throw It Back W// MXTR - Bounce"
+    },
+    "kanine-b2b-sota": {
+      "videoId": "ubnIR93S_9Y",
+      "start": 0,
+      "end": 3454,
+      "kind": "live",
       "label": "drop",
       "source": "artist",
       "full": true
@@ -4240,6 +5513,15 @@
       "source": "artist",
       "full": true
     },
+    "l33": {
+      "videoId": "2-RYBO8oo4A",
+      "start": 0,
+      "end": 3209,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "laidback-luke": {
       "videoId": "YqPzU0obhVo",
       "start": 0,
@@ -4275,6 +5557,14 @@
       "label": "drop",
       "source": "artist"
     },
+    "leveltronics": {
+      "videoId": "L_jPamyDYMo",
+      "start": 0,
+      "end": 30,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist"
+    },
     "levity": {
       "videoId": "LXVYTEqFarM",
       "start": 2442.5,
@@ -4282,6 +5572,15 @@
       "kind": "mixset",
       "label": "drop",
       "source": "artist"
+    },
+    "lil-texas": {
+      "videoId": "9WsxwCAvpek",
+      "start": 0,
+      "end": 3611,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
     },
     "lilly-palmer": {
       "videoId": "e_cmlGboRjA",
@@ -4296,6 +5595,15 @@
       "videoId": "wZAAdVRsubM",
       "start": 0,
       "end": 7185,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "loco-dice": {
+      "videoId": "sNO4AmU8V5U",
+      "start": 0,
+      "end": 5487,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -4446,6 +5754,15 @@
       "source": "artist",
       "full": true
     },
+    "marlo": {
+      "videoId": "ieDJyJRuSMo",
+      "start": 0,
+      "end": 3581,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "marlon-hoffstadt": {
       "videoId": "rG1DvjvXCls",
       "start": 0,
@@ -4507,6 +5824,15 @@
       "kind": "live",
       "label": "drop",
       "source": "artist"
+    },
+    "max-styler": {
+      "videoId": "98PbnkVqv1s",
+      "start": 0,
+      "end": 5400,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
     },
     "maxi-meraki": {
       "videoId": "2tVL-GRQnq8",
@@ -4697,6 +6023,15 @@
       "source": "artist",
       "full": true
     },
+    "nobiblack": {
+      "videoId": "5LrbUlpVqDM",
+      "start": 0,
+      "end": 2651,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "nome": {
       "videoId": "ukcTmZ096MQ",
       "start": 0,
@@ -4732,6 +6067,15 @@
       "label": "drop",
       "source": "artist"
     },
+    "odd-mob": {
+      "videoId": "-cUQkKoDkZA",
+      "start": 0,
+      "end": 7212,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "of-the-trees": {
       "videoId": "b3E9eB6Uw_E",
       "start": 0,
@@ -4758,6 +6102,24 @@
       "label": "drop",
       "source": "artist"
     },
+    "omnom": {
+      "videoId": "cMeZhxoi9RA",
+      "start": 0,
+      "end": 6450,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "omri": {
+      "videoId": "Zc5_BHxnp2M",
+      "start": 0,
+      "end": 7420,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "onfaya": {
       "videoId": "wRLPw2YVnLE",
       "start": 0,
@@ -4776,11 +6138,38 @@
       "source": "artist",
       "full": true
     },
+    "osmosis-jones": {
+      "videoId": "7BOum9krRdU",
+      "start": 0,
+      "end": 3577,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "palmera": {
       "videoId": "RQwejuofvzc",
       "start": 0,
       "end": 2695,
       "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "paul-van-dyk": {
+      "videoId": "fhIZ2NKiSAk",
+      "start": 0,
+      "end": 8172,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "peekaboo": {
+      "videoId": "zdP2u688G-Q",
+      "start": 0,
+      "end": 4236,
+      "kind": "live",
       "label": "drop",
       "source": "artist",
       "full": true
@@ -4792,6 +6181,15 @@
       "kind": "mv",
       "label": "drop",
       "source": "artist"
+    },
+    "peterblue": {
+      "videoId": "SKSp6l5F7Fs",
+      "start": 0,
+      "end": 3211,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
     },
     "petra": {
       "videoId": "oQejtZ1UlEc",
@@ -4820,6 +6218,15 @@
       "source": "artist",
       "full": true
     },
+    "pnny-collective": {
+      "videoId": "Yuz1Vy1GwN4",
+      "start": 0,
+      "end": 3199,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "puffer-p": {
       "videoId": "0o2NiEy_U04",
       "start": 0,
@@ -4842,6 +6249,15 @@
       "videoId": "BkLtCsNrP30",
       "start": 0,
       "end": 3584,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "rafael": {
+      "videoId": "8iAqhdSixmI",
+      "start": 0,
+      "end": 8533,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -4918,6 +6334,15 @@
       "source": "artist",
       "full": true
     },
+    "restricted": {
+      "videoId": "TxCMRS23Dy8",
+      "start": 0,
+      "end": 3439,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "riviere": {
       "videoId": "ziyyywwTdrY",
       "start": 0,
@@ -4973,6 +6398,15 @@
       "source": "artist",
       "full": true
     },
+    "roz": {
+      "videoId": "WVzqS_R6-uk",
+      "start": 0,
+      "end": 4371,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "sabai": {
       "videoId": "WgrjwR0Qvr8",
       "start": 0,
@@ -4991,10 +6425,28 @@
       "source": "artist",
       "full": true
     },
+    "sam-linden": {
+      "videoId": "gosHy0cnpj8",
+      "start": 0,
+      "end": 1271,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "san-holo": {
       "videoId": "JGbl-zSWxJw",
       "start": 0,
       "end": 3454,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "sean-fortune": {
+      "videoId": "m0YLvFdHB8E",
+      "start": 0,
+      "end": 4361,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -5031,6 +6483,34 @@
       "videoId": "6eDyXiQrPYA",
       "start": 0,
       "end": 3583,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "showtek": {
+      "videoId": "HFIt3oOUXQ0",
+      "start": 0,
+      "end": 3630,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "sickmode": {
+      "videoId": "PJUPwtAYLzs",
+      "start": 0,
+      "end": 1732,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true,
+      "trackTitle": "01:40 - Sickmode & Krowdexx - Noisemakers Intro"
+    },
+    "sihk": {
+      "videoId": "-C5dUFxIdK8",
+      "start": 0,
+      "end": 3847,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -5080,6 +6560,15 @@
       "label": "drop",
       "source": "artist"
     },
+    "sofi-tukker": {
+      "videoId": "o1hV2yQa2GY",
+      "start": 0,
+      "end": 5230,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "solardo": {
       "videoId": "Hii2NaEu4ag",
       "start": 0,
@@ -5127,6 +6616,24 @@
       "source": "artist",
       "full": true
     },
+    "subtronics": {
+      "videoId": "-A-XIBMDgj0",
+      "start": 0,
+      "end": 4194,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "supergloss": {
+      "videoId": "GCZXLnzEoWM",
+      "start": 0,
+      "end": 3408,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "swedish-house-mafia": {
       "videoId": "byHTUyYS7bA",
       "start": 0,
@@ -5163,10 +6670,29 @@
       "source": "artist",
       "full": true
     },
+    "tiesto": {
+      "videoId": "kG0SVvz9e-g",
+      "start": 0,
+      "end": 5309,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true,
+      "trackTitle": "Tiësto ft. Olivia Sebastianelli - Don't Lose Your Head"
+    },
     "troyboi": {
       "videoId": "0Ahjqyo876s",
       "start": 0,
       "end": 4245,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "turbulences": {
+      "videoId": "xkOjpytBpEY",
+      "start": 0,
+      "end": 3933,
       "kind": "live",
       "label": "drop",
       "source": "artist",
@@ -5226,6 +6752,24 @@
       "source": "artist",
       "full": true
     },
+    "vintage-culture": {
+      "videoId": "TDuFnUAo4II",
+      "start": 0,
+      "end": 12492,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "vtss": {
+      "videoId": "-q-A8-PvsMQ",
+      "start": 0,
+      "end": 5364,
+      "kind": "mixset",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
     "whethan": {
       "videoId": "1Q-j11Nlm4k",
       "start": 2529.8,
@@ -5242,6 +6786,14 @@
       "label": "drop",
       "source": "artist",
       "full": true
+    },
+    "whomadewho": {
+      "videoId": "XobNGOQw7hI",
+      "start": 0,
+      "end": 30,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist"
     },
     "william-kiss": {
       "videoId": "dAezWnVu76c",
@@ -5264,6 +6816,15 @@
       "videoId": "hAQlETXIc-Y",
       "start": 0,
       "end": 3614,
+      "kind": "live",
+      "label": "drop",
+      "source": "artist",
+      "full": true
+    },
+    "wujackers": {
+      "videoId": "hETN3BA-eXc",
+      "start": 0,
+      "end": 4950,
       "kind": "live",
       "label": "drop",
       "source": "artist",
