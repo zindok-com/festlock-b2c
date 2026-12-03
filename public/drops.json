@@ -2313,12 +2313,11 @@
       },
       "martin-garrix": {
         "videoId": "sqxFW3RXGdo",
-        "start": 0,
-        "end": 3541,
+        "start": 1084,
+        "end": 1144,
         "kind": "live",
         "label": "drop",
-        "source": "artist",
-        "full": true
+        "source": "artist"
       },
       "mike-bond": {
         "videoId": "CATSxIG2FNE",
