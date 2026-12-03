@@ -9,12 +9,29 @@ const FONTS = "fl-fonts-v1"; // src/offline.ts 가 글꼴을 여기에 넣는다
 const SHELL_FILES = __SHELL__;
 const SHELL_SET = new Set(SHELL_FILES);
 
+/**
+ * 리다이렉트를 거친 응답을 깨끗한 응답으로 다시 만든다.
+ * Vercel cleanUrls 때문에 /index.html 은 308 로 / 에 넘겨지는데, 그렇게 받은 응답(redirected=true)을
+ * 페이지 열기(navigate)에 돌려주면 브라우저가 거부해서(ERR_FAILED) 오프라인에서 화면이 안 열린다.
+ */
+async function clean(res) {
+  if (!res.redirected) return res;
+  return new Response(await res.blob(), { status: res.status, statusText: res.statusText, headers: res.headers });
+}
+
 self.addEventListener("install", (e) => {
   e.waitUntil(
-    caches
-      .open(SHELL)
-      .then((c) => c.addAll(SHELL_FILES))
-      .then(() => self.skipWaiting()),
+    (async () => {
+      const c = await caches.open(SHELL);
+      await Promise.all(
+        SHELL_FILES.map(async (f) => {
+          const res = await fetch(f, { cache: "reload" });
+          if (!res.ok) throw new Error("shell " + f + " " + res.status);
+          await c.put(f, await clean(res));
+        }),
+      );
+      await self.skipWaiting();
+    })(),
   );
 });
 
@@ -37,7 +54,8 @@ async function navigate(req) {
     return res;
   } catch {
     const c = await caches.open(SHELL);
-    return (await c.match("/index.html")) || Response.error();
+    const hit = await c.match("/index.html");
+    return hit ? await clean(hit) : Response.error();
   }
 }
 
