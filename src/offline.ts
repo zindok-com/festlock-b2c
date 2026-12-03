@@ -6,7 +6,7 @@ import { useSyncExternalStore } from "react";
 import { THEME_FONTS } from "./fest/cardTheme";
 
 /** 오프라인으로 쓰기를 여는 페스티벌 (TML 먼저. 다른 곳은 여기에 slug 만 더하면 켜진다) */
-export const OFFLINE_FESTS = new Set<string>(["tomorrowland-thailand-2026"]);
+export const OFFLINE_FESTS = new Set<string>(["tomorrowland-thailand-2026", "edc-thailand-2026"]);
 
 const KEY = "fl:offline";
 /** 서비스워커(scripts/sw.template.js)의 FONTS 와 같은 이름 */

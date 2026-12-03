@@ -64,6 +64,7 @@ const TUT: TutConfig = {
   dropSlug: SLUG,
   prefer: "martin-garrix",
   sample: "/tutorial/tml.webp",
+  offline: true,
 };
 
 function Block({ it, on, live, theme, start, end, reverse, onToggle, onInfo }: { it: FItem; on: boolean; live: boolean; theme: CardTheme; start: number; end: number; reverse: boolean; onToggle: (id: string) => void; onInfo: (id: string) => void }) {

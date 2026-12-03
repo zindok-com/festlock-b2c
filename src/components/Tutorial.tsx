@@ -46,10 +46,12 @@ export interface TutConfig {
   prefer?: string;
   /** 마지막(저장) 단계에서 "이런 이미지가 만들어져요"로 보여 줄 예시 배경화면 (public/tutorial/…) */
   sample?: string;
+  /** "오프라인으로 쓰기" 칩을 보여 주는 단계를 넣는다 (OFFLINE_FESTS 에 든 페이지만) */
+  offline?: boolean;
 }
 const EDC_TUT: TutConfig = { storageKey: TUT_KEY, block: ".col .blk:nth-child(2)", blockFallback: ".blk", sample: "/tutorial/edc.webp" };
 
-function makeSteps(firstBlock: () => Element | null, withDrop: boolean, withTheme = false): Step[] {
+function makeSteps(firstBlock: () => Element | null, withDrop: boolean, withTheme = false, withOffline = false): Step[] {
   const steps: Step[] = [
   {
     target: firstBlock,
@@ -81,6 +83,8 @@ function makeSteps(firstBlock: () => Element | null, withDrop: boolean, withThem
   // 카드 모양을 고를 수 있는 페이지면 맨 앞에 "카드 모양을 골라요" 단계 (고르면 아래 단계들도 그 모양으로 보인다)
   if (withTheme) steps.unshift({ target: () => document.querySelector(".zon .ct-menu"), theme: true, title: "tut.theme.t", body: "tut.theme.b" });
   if (withDrop) steps.splice(withTheme ? 4 : 3, 0, { target: () => document.querySelector(".sheet .drop-top"), sheet: true, demoDrop: true, title: "tut.drop.t", body: "tut.drop.b" });
+  // 오프라인으로 쓰기: 마지막(배경화면 저장) 단계 바로 앞에서 칩을 가리킨다
+  if (withOffline) steps.splice(steps.length - 1, 0, { target: () => document.querySelector(".off-chip"), icon: "tap", title: "tut.off.t", body: "tut.off.b" });
   return steps;
 }
 
@@ -123,7 +127,7 @@ export function Tutorial({ onClose, onInfo, config = EDC_TUT, themePick }: Props
     () => (dropPick ? document.querySelector(`${config.blockFallback}[data-id="${dropPick}"]`) : null) ?? document.querySelector(config.block) ?? document.querySelector(config.blockFallback),
     [config, dropPick],
   );
-  const STEPS = useMemo(() => makeSteps(firstBlock, !!dropPick, !!themePick), [firstBlock, dropPick, !!themePick]);
+  const STEPS = useMemo(() => makeSteps(firstBlock, !!dropPick, !!themePick, !!config.offline), [firstBlock, dropPick, !!themePick, config.offline]);
   const [i, setI] = useState(0);
   const [r, setR] = useState<Rect | null>(null);
   const demoId = useRef<string | null>(null);

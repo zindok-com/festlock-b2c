@@ -147,6 +147,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "배경화면으로 저장",
     "tut.s4.b": "다 골랐으면 여기서 인스타 스토리(9:16)나 폰 배경화면(9:19) 이미지로 저장할 수 있어요.",
     "tut.save.ex": "이런 이미지가 만들어져요 (예시)",
+    "tut.off.t": "오프라인으로도 볼 수 있어요",
+    "tut.off.b": "여기서 홈 화면에 추가하고 저장해 두면, 페스티벌장에서 인터넷이 안 될 때도 내 라인업을 볼 수 있어요. (오프라인일 때는 사진 없이 이름만 보여요)",
     "tut.save.here": "지금 앱 안 브라우저(인스타그램 등)로 보고 계시네요. 여기서는 저장 버튼이 안 먹혀요. 이미지를 꾹 눌러 저장하거나 스크린샷을 찍어 주세요. 크롬·사파리에서 열면 버튼으로 바로 저장돼요.",
   },
   en: {
@@ -251,6 +253,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "Save as wallpaper",
     "tut.s4.b": "When you're done, save your picks here as an Instagram story (9:16) or phone wallpaper (9:19) image.",
     "tut.save.ex": "You'll get an image like this (example)",
+    "tut.off.t": "Works offline too",
+    "tut.off.b": "Add it to your home screen and save it here, and you can still see your lineup at the festival when there's no signal. (Offline, names show without photos.)",
     "tut.save.here": "You're viewing this in an in-app browser (Instagram etc.), so the save button won't work here. Press and hold the image to save it, or take a screenshot. Open it in Chrome or Safari and the button saves it directly.",
   },
   ja: {
@@ -355,6 +359,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "壁紙として保存",
     "tut.s4.b": "選び終わったら、ここでインスタストーリー(9:16)やスマホ壁紙(9:19)の画像として保存できます。",
     "tut.save.ex": "こんな画像が作られます(例)",
+    "tut.off.t": "オフラインでも見られます",
+    "tut.off.b": "ここでホーム画面に追加して保存しておくと、会場で電波がないときもマイラインナップを見られます。(オフライン中は写真なしで名前だけ表示されます)",
     "tut.save.here": "今はアプリ内ブラウザ(Instagramなど)でご覧のため、保存ボタンが使えません。画像を長押しして保存するか、スクリーンショットを撮ってください。ChromeやSafariで開けばボタンでそのまま保存できます。",
   },
   zh: {
@@ -459,6 +465,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "保存为壁纸",
     "tut.s4.b": "选好后，可在这里保存为 Instagram 快拍(9:16)或手机壁纸(9:19)图片。",
     "tut.save.ex": "会生成这样的图片(示例)",
+    "tut.off.t": "离线也能看",
+    "tut.off.b": "在这里添加到主屏幕并保存,即使在音乐节现场没有网络也能查看你的阵容。(离线时只显示名字,不显示照片)",
     "tut.save.here": "您现在是在应用内浏览器(如 Instagram)中查看，保存按钮无法使用。请长按图片保存，或直接截图。在 Chrome 或 Safari 中打开即可用按钮直接保存。",
   },
   zht: {
@@ -563,6 +571,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "儲存為桌布",
     "tut.s4.b": "選好後，可在這裡儲存為 Instagram 限時動態(9:16)或手機桌布(9:19)圖片。",
     "tut.save.ex": "會生成這樣的圖片(示例)",
+    "tut.off.t": "離線也能看",
+    "tut.off.b": "在這裡加入主畫面並儲存,即使在音樂節現場沒有網路也能查看你的陣容。(離線時只顯示名字,不顯示照片)",
     "tut.save.here": "您現在是在 App 內建瀏覽器(如 Instagram)中檢視，儲存按鈕無法使用。請長按圖片儲存，或直接截圖。在 Chrome 或 Safari 中開啟即可用按鈕直接儲存。",
   },
   es: {
@@ -670,6 +680,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "Guardar como fondo de pantalla",
     "tut.s4.b": "Cuando termines, guarda tu selección aquí como historia de Instagram (9:16) o fondo de pantalla (9:19).",
     "tut.save.ex": "Obtendrás una imagen así (ejemplo)",
+    "tut.off.t": "También funciona sin conexión",
+    "tut.off.b": "Añádelo a la pantalla de inicio y guárdalo aquí: podrás ver tu lineup en el festival aunque no haya señal. (Sin conexión se ven los nombres, sin fotos.)",
     "tut.save.here": "Estás viendo esto en el navegador de otra app (Instagram, etc.), así que el botón de guardar no funciona aquí. Mantén pulsada la imagen para guardarla o haz una captura de pantalla. Ábrelo en Chrome o Safari y el botón la guarda directamente.",
   },
   vi: {
@@ -777,6 +789,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "Lưu làm hình nền",
     "tut.s4.b": "Khi chọn xong, hãy lưu lựa chọn tại đây thành ảnh story Instagram (9:16) hoặc hình nền điện thoại (9:19).",
     "tut.save.ex": "Bạn sẽ nhận được một ảnh như thế này (ví dụ)",
+    "tut.off.t": "Xem được cả khi offline",
+    "tut.off.b": "Thêm vào màn hình chính và lưu ở đây, bạn vẫn xem được lineup của mình ở lễ hội khi mất sóng. (Khi offline chỉ hiện tên, không có ảnh.)",
     "tut.save.here": "Bạn đang xem trong trình duyệt của ứng dụng khác (Instagram, v.v.) nên nút lưu không hoạt động ở đây. Hãy nhấn giữ ảnh để lưu hoặc chụp màn hình. Mở bằng Chrome hoặc Safari thì nút sẽ lưu trực tiếp.",
   },
   th: {
@@ -884,6 +898,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "บันทึกเป็นวอลเปเปอร์",
     "tut.s4.b": "เมื่อเลือกเสร็จ บันทึกที่เลือกตรงนี้เป็นสตอรี่ Instagram (9:16) หรือวอลเปเปอร์โทรศัพท์ (9:19)",
     "tut.save.ex": "คุณจะได้ภาพแบบนี้ (ตัวอย่าง)",
+    "tut.off.t": "ดูแบบออฟไลน์ได้ด้วย",
+    "tut.off.b": "เพิ่มไปที่หน้าจอหลักแล้วบันทึกไว้ตรงนี้ ก็ดูไลน์อัปของคุณได้แม้ในงานจะไม่มีสัญญาณ (ตอนออฟไลน์จะแสดงแค่ชื่อ ไม่มีรูป)",
     "tut.save.here": "คุณกำลังดูในเบราว์เซอร์ของแอปอื่น (Instagram ฯลฯ) ปุ่มบันทึกจึงใช้ไม่ได้ที่นี่ กดค้างที่ภาพเพื่อบันทึก หรือแคปหน้าจอ หากเปิดใน Chrome หรือ Safari ปุ่มจะบันทึกให้โดยตรง",
   },
   id: {
@@ -991,6 +1007,8 @@ const T: Record<Lang, Dict> = {
     "tut.s4.t": "Simpan sebagai wallpaper",
     "tut.s4.b": "Setelah selesai, simpan pilihanmu di sini sebagai story Instagram (9:16) atau wallpaper ponsel (9:19).",
     "tut.save.ex": "Kamu akan mendapat gambar seperti ini (contoh)",
+    "tut.off.t": "Bisa dilihat offline juga",
+    "tut.off.b": "Tambahkan ke layar utama dan simpan di sini, kamu tetap bisa melihat lineup-mu di festival saat tidak ada sinyal. (Saat offline hanya nama yang tampil, tanpa foto.)",
     "tut.save.here": "Kamu melihat ini di browser dalam aplikasi lain (Instagram, dll.), jadi tombol simpan tidak berfungsi di sini. Tahan gambar untuk menyimpannya atau ambil tangkapan layar. Buka di Chrome atau Safari agar tombol langsung menyimpannya.",
   },
 };

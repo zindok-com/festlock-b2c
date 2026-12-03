@@ -3,6 +3,8 @@
 //  - 고른 라인업은 "내 라인업" 배경화면(인스타 스토리 9:16 · 폰 배경화면)으로 저장 (edcthCanvas.ts)
 //  - 시간표가 발표되면 edcth.ts 에 시간을 넣고 VacPage 같은 시간표 화면으로 바꾼다
 import { useCallback, useMemo, useState, type CSSProperties } from "react";
+import { Tutorial, type TutConfig } from "../components/Tutorial";
+import { OfflineChip } from "./OfflineSheet";
 import { LangMenu, Rich, useI18n } from "../i18n";
 import { EDCTH_DAYS, EDCTH_HOSTS, EDCTH_ITEMS, EDCTH_STAGES } from "./edcth";
 import { initialsOf, useFestTheme, useSelection } from "./common";
@@ -23,6 +25,16 @@ const BYID = Object.fromEntries(EDCTH_ITEMS.map((i) => [i.id, i]));
 const STAGE = Object.fromEntries(EDCTH_STAGES.map((s) => [s.key, s]));
 const EXPORT_OPTS: ExportOpt[] = ["lock", "noPhoto"];
 const ALL = "all";
+// 튜토리얼: 드랍이 있는 아티스트 카드로 시연 (없으면 두 번째 카드)
+const TUT: TutConfig = {
+  storageKey: "fl:edcth:tut",
+  block: ".edl-grid .edl-card:nth-child(2)",
+  blockFallback: ".edl-card",
+  text: { "tut.s1.b": "f.edcth.tut.s1.b", "tut.s3.b": "f.tut.s3.b" },
+  dropSlug: SLUG,
+  sample: "/tutorial/edcth.webp",
+  offline: true,
+};
 
 function Card({ it, on, onToggle, onInfo }: { it: FItem; on: boolean; onToggle: (id: string) => void; onInfo: (id: string) => void }) {
   const { t } = useI18n();
@@ -68,8 +80,16 @@ export function EdcThPage() {
   const { sel, setSel, toggle } = useSelection(SLUG, VALID);
   const [info, setInfo] = useState<string | null>(null);
   const [exporting, setExporting] = useState(false);
+  const [tut, setTut] = useState(() => {
+    try {
+      return localStorage.getItem(TUT.storageKey) !== "1";
+    } catch {
+      return true;
+    }
+  });
+  const tutInfo = useCallback((id: string | null) => setInfo(id), []);
   const { toast, node: toastNode } = useToast();
-  useBodyLock(!!info || exporting);
+  useBodyLock(!!info || exporting || tut);
   const { armed, reset } = useArmedReset(() => setSel(new Set()));
 
   const total = sel.size;
@@ -140,6 +160,12 @@ export function EdcThPage() {
               </button>
             ))}
           </div>
+          <div className="zon-bar">
+            <OfflineChip slug={SLUG} />
+            <button className="chip help" type="button" aria-label={t("help")} onClick={() => setTut(true)}>
+              ?
+            </button>
+          </div>
         </div>
 
         <div className="edl" key={dayId}>
@@ -196,6 +222,7 @@ export function EdcThPage() {
           on={sel.has(infoIt.id)}
           onToggle={() => toggle(infoIt.id)}
           onClose={() => setInfo(null)}
+          inTutorial={tut}
         />
       )}
       {exporting && (
@@ -214,6 +241,7 @@ export function EdcThPage() {
         />
       )}
       {poster.open && <PosterViewer title="EDC THAILAND 2026" posters={POSTERS.map((p) => ({ src: p.src, label: t(p.key) }))} onClose={poster.hide} />}
+      {tut && <Tutorial config={TUT} onClose={() => setTut(false)} onInfo={tutInfo} />}
       {toastNode}
     </>
   );
