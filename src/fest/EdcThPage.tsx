@@ -32,11 +32,11 @@ const SLUG = "edc-thailand-2026";
 const FACE = "edcth";
 const POSTERS = [{ src: "/poster/edcth-key.webp", key: "f.posterKey" }];
 const PPM = 2.6;
-/** 날(day)마다 표가 시작·끝나는 시각 (그날 공연의 처음·끝을 정시로 맞춘다) */
+/** 날(day)마다 표가 시작·끝나는 시각. 시작은 정시로 내리고, 끝은 마지막 공연이 끝나는 시각 그대로 (매일 00:30 에 끝나서 01:00 까지 빈 칸이 생기지 않게) */
 const RANGE: Record<string, [number, number]> = Object.fromEntries(
   EDCTH_DAYS.map((d) => {
     const l = EDCTH_ITEMS.filter((i) => i.day === d.id);
-    return [d.id, [Math.floor(Math.min(...l.map((i) => i.s)) / 60) * 60, Math.ceil(Math.max(...l.map((i) => i.e)) / 60) * 60]];
+    return [d.id, [Math.floor(Math.min(...l.map((i) => i.s)) / 60) * 60, Math.max(...l.map((i) => i.e))]];
   }),
 );
 const VALID = new Set(EDCTH_ITEMS.map((i) => i.id));
@@ -303,7 +303,8 @@ export function EdcThPage() {
   const report = useCallback((ids: string[]) => Promise.all(ids.map((d) => reportFest("edcth", d, EDCTH_ITEMS.filter((i) => i.day === d && sel.has(i.id)).map((i) => i.id)))), [sel]);
 
   const infoIt = info ? BYID[info] : null;
-  const colStyle = { height: (END - START) * PPM } as CSSProperties;
+  // 거꾸로 보기에서는 표 맨 위가 END(00:30)라 정시 줄 무늬를 END 의 분만큼 내려 시각 글자와 맞춘다
+  const colStyle = { height: (END - START) * PPM, backgroundPositionY: reverse ? (END % 60) * PPM : 0 } as CSSProperties;
   return (
     <>
       <div className={"wrap zon edth" + (cssSync && MANY ? " css-sync" : "")} style={FIT_STYLE} data-ct={ctheme} ref={root}>
