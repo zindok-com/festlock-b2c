@@ -870,6 +870,16 @@ html[data-fest="edcth"] .sheet .art .g{color:var(--accent);font-weight:800}
 .edth .hero h1.zon-logo{font-size:clamp(30px,10vw,46px);line-height:.95;letter-spacing:.01em;background:linear-gradient(90deg,#c8ff3a,#46e6ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 0 #1a0638) drop-shadow(0 0 14px rgba(255,79,216,.5))}
 .edth .hero h1.zon-logo span{display:block;font-size:.62em;background:none;-webkit-text-fill-color:#ffe14d;color:#ffe14d}
 .edth .sticky{background:rgba(21,6,48,.3);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+/* 타임테이블 (2026-12-13 시간표 발표 후): TML 표와 같은 구조, EDC 보라·라임 색 */
+html[data-fest="edcth"] .top-btn{background:#5a1a9e;color:#f5eeff;box-shadow:inset 0 0 0 2px rgba(200,255,58,.5)}
+.edth .axis,.edth .zon-corner{background:transparent}
+.edth .axis span{color:rgba(245,238,255,.72)}
+.edth .col{background:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--ppm) * 60 - 1px),rgba(245,238,255,.1) calc(var(--ppm) * 60 - 1px),rgba(245,238,255,.1) calc(var(--ppm) * 60))}
+.edth .head .b{color:#f5eeff}
+.edth .head .h{color:#c8ff3a}
+.edth .blk{--bgc:rgba(28,10,58,.9);color:#d9cdf0;box-shadow:inset 0 0 0 1px rgba(245,238,255,.16)}
+.edth .blk .tm{color:#f5eeff}
+.edth .blk.ph .tm-top{background:rgba(21,6,48,.78);color:#fff}
 
 /* 무대별 라인업 카드 */
 .edl{display:flex;flex-direction:column;gap:22px;padding:14px 4px 8px}
