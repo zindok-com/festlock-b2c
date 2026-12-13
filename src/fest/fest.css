@@ -908,3 +908,18 @@ html[data-fest="edcth"] .top-btn{background:#5a1a9e;color:#f5eeff;box-shadow:ins
 @media (prefers-reduced-motion:reduce){.edl-card,.edl-ph img{transition:none}.edl-card:active{transform:none}}
 /* 이미지 옵션이 4개(헤드라이너부터 포함)면 한 줄에 다 안 들어가서 2×2 로 놓는다 */
 .fx-card .seg.opts:has(> :nth-child(4)){display:grid;grid-template-columns:1fr 1fr}
+/* EDC 태국 카드 장르: 장르 단위로 줄바꿈(줄 수 제한 없음 — 모자라면 카드가 세로로 늘어난다, PPM_GENRE), 추정(~)은 기울임 */
+.edth .blk .gn,.edth .blk.ph .gn{display:flex;flex-wrap:wrap;column-gap:.32em;row-gap:0;white-space:normal;overflow:visible;max-height:none;text-overflow:clip}
+/* 장르 하나가 한 줄에 안 들어가면(MELODIC TECHNO 등) 그 장르만 단어 사이에서 줄을 바꾼다 */
+.edth .blk .gn .gp{white-space:normal;max-width:100%}
+.edth .blk .gn.gi{font-style:italic}
+/* 장르 버튼: 거꾸로 보기 버튼과 같은 모양·색 */
+.ct-menu .chip.gn-chip{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;padding:7px 12px}
+.ct-menu .chip.gn-chip[aria-pressed="true"]{background:var(--accent,#fff);color:#101010;box-shadow:none}
+/* 장르를 숨기던 모양(1 포스터·4 듀오톤·6 폴라로이드·8 모노)에도 EDC 태국은 장르를 보인다 */
+.zon.edth[data-ct="poster"] .blk.ph .gn{display:flex;justify-content:center;text-align:center;order:2;margin-top:2px;color:#aab3c6;opacity:1}
+.zon.edth[data-ct="poster"] .blk.ph .tm-top{order:4}
+.zon.edth[data-ct="duo"] .blk .gn{display:flex;opacity:.9}
+.zon.edth[data-ct="polaroid"] .blk.ph .gn{display:flex;color:#6d675a;opacity:1;font-family:"DM Mono","Noto Sans KR",monospace;font-weight:500;margin-top:3px}
+.zon.edth[data-ct="polaroid"] .blk.ph .cap:has(.gn){height:auto;min-height:40px;padding:5px 4px 17px}
+.zon.edth[data-ct="mono"] .blk .gn{display:flex;justify-content:center;text-align:center;opacity:.85;text-shadow:0 1px 3px rgba(0,0,0,.85)}

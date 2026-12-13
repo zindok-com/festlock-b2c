@@ -6,6 +6,7 @@
 //  - 무대 진행(HOSTED BY …)은 무대 이름 아래 작은 글씨 (EDCTH_GENRE)
 // 사진: faces-src/edcth → Blob artists/edcth/<id>.webp (ownPhotos.ts) + 다른 페스티벌 사진(faceAlias.ts). 사진이 없는 칸은 이니셜. 영상은 drops.json
 import { rows, type FDay, type FItem, type FStage } from "./types";
+import { EDCTH_GENRES } from "./edcthGenres";
 
 export const EDCTH_DAYS: FDay[] = [
   { id: "fri", date: "2026-12-18", short: "12/18 FRI", utc: 7, label: { ko: "12.18 금", en: "Fri 12/18", ja: "12/18 金", zh: "12/18 周五", zht: "12/18 週五", es: "vie 18 dic", vi: "T6 18/12", th: "ศ. 18 ธ.ค.", id: "Jum 18 Des" } },
@@ -18,7 +19,7 @@ export const EDCTH_STAGES: FStage[] = [
   { key: "kinetic", name: "KINETIC FIELD", color: "#ff9f2e", ink: "#2a1300" },
   { key: "circuit", name: "CIRCUIT GROUNDS", color: "#4d8dff", ink: "#ffffff" },
   { key: "neon", name: "NEON GARDEN", color: "#a06bff", ink: "#ffffff" },
-  { key: "stereo", name: "STEREOBLOOM", color: "#e64fd2", ink: "#ffffff" },
+  { key: "stereo", name: "STEREO BLOOM", color: "#e64fd2", ink: "#ffffff" },
   { key: "bionic", name: "BIONIC JUNGLE", color: "#2fd08f", ink: "#032016" },
   { key: "boombox", name: "BOOMBOX STAGE", color: "#ff5a6e", ink: "#ffffff" },
 ];
@@ -30,7 +31,7 @@ export const EDCTH_GENRE: Record<string, Record<string, string>> = {
   sun: { neon: "FACTORY 93", stereo: "BASSCON" },
 };
 
-export const EDCTH_ITEMS: FItem[] = [
+const EDCTH_BASE: FItem[] = [
   ...rows("fri", "kinetic", [
     ["16:00", "17:09", "hanky", "HANKY", "HANKY"],
     ["17:09", "18:09", "sabai", "SABAI", "SABAI"],
@@ -197,3 +198,9 @@ export const EDCTH_ITEMS: FItem[] = [
     ["23:30", "24:30", "brenda", "BRENDA", "BRENDA"],
   ]),
 ];
+
+/** 장르 붙이기 (edcthGenres.ts — 확인 못 한 아티스트는 비어 있고, 추정은 genreConf "inferred" → 화면에 "~") */
+export const EDCTH_ITEMS: FItem[] = EDCTH_BASE.map((i) => {
+  const g = EDCTH_GENRES[i.id];
+  return g ? { ...i, genre: g.g, ...(g.conf === "inferred" ? { genreConf: "inferred" as const } : {}) } : i;
+});

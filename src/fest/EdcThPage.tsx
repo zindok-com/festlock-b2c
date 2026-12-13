@@ -7,7 +7,7 @@ import { OverlapNote } from "./OverlapNote";
 import { calcClashes } from "./overlap";
 import { LangMenu, Rich, useI18n } from "../i18n";
 import { EDCTH_DAYS, EDCTH_GENRE, EDCTH_ITEMS, EDCTH_STAGES } from "./edcth";
-import { firstStart, hourList, isLive, markAr, names, useFestTheme, useFont, useNowKst, useSelection } from "./common";
+import { firstStart, genreText, hourList, isLive, markAr, names, useFestTheme, useFont, useNowKst, useSelection } from "./common";
 import { festFace } from "./faces";
 import { cutSrc } from "./cutouts";
 import { THEME_FONTS, useCardTheme, type CardTheme } from "./cardTheme";
@@ -32,6 +32,8 @@ const SLUG = "edc-thailand-2026";
 const FACE = "edcth";
 const POSTERS = [{ src: "/poster/edcth-key.webp", key: "f.posterKey" }];
 const PPM = 2.6;
+/** 장르를 보일 때의 1분 높이(px). 이름·장르·시간이 짧은 카드에도 들어가게 카드를 세로로 늘린다 */
+const PPM_GENRE = 3.0;
 /** 왼쪽 시간축 너비 (fest.css .edth .zon-track 첫 칸과 같게). 30px 이면 "00:00" 같은 글자 앞이 잘려서 넓혔다 */
 const AXIS = 36;
 /** 날(day)마다 표가 시작·끝나는 시각. 시작은 정시로 내리고, 끝은 마지막 공연이 끝나는 시각 그대로 (매일 00:30 에 끝나서 01:00 까지 빈 칸이 생기지 않게) */
@@ -69,8 +71,48 @@ const TUT: TutConfig = {
   offline: true,
 };
 
-function Block({ it, on, live, theme, start, end, reverse, onToggle, onInfo }: { it: FItem; on: boolean; live: boolean; theme: CardTheme; start: number; end: number; reverse: boolean; onToggle: (id: string) => void; onInfo: (id: string) => void }) {
+/** 카드 장르 줄. 좁은 카드에서 "TECH HOUSE · HOUSE" 가 잘리지 않게 장르 단위로만 줄을 바꾼다 (최대 2줄) */
+function GenreLine({ text, inferred }: { text: string; inferred: boolean }) {
+  // 카드에서는 PROGRESSIVE 를 PROG 로 줄인다 (아티스트 창에는 전체 이름)
+  const parts = text.split(" · ").map((p) => p.replace(/\bPROGRESSIVE\b/, "PROG"));
+  return (
+    <span className={"gn" + (inferred ? " gi" : "")}>
+      {parts.map((p, i) => (
+        <span key={i} className="gp">
+          {(i ? "· " : "") + p}
+        </span>
+      ))}
+    </span>
+  );
+}
+
+const GENRE_KEY = "fl:edcth:genre";
+/** 카드에 장르를 작게 보일지 (기본: 보임, 이 기기에 기억) */
+function useGenreToggle(): [boolean, () => void] {
+  const [on, setOn] = useState(() => {
+    try {
+      return localStorage.getItem(GENRE_KEY) !== "0";
+    } catch {
+      return true;
+    }
+  });
+  const toggle = useCallback(() => {
+    setOn((v) => {
+      try {
+        localStorage.setItem(GENRE_KEY, v ? "0" : "1");
+      } catch {
+        /* 저장이 막힌 브라우저 */
+      }
+      return !v;
+    });
+  }, []);
+  return [on, toggle];
+}
+
+function Block({ it, on, live, theme, start, end, reverse, showGenre, ppm, onToggle, onInfo }: { it: FItem; on: boolean; live: boolean; theme: CardTheme; start: number; end: number; reverse: boolean; showGenre: boolean; ppm: number; onToggle: (id: string) => void; onInfo: (id: string) => void }) {
   const { t } = useI18n();
+  // 장르 (edcthGenres.ts). 추정한 장르는 앞에 "~"
+  const genre = showGenre ? genreText(it) : null;
   const st = STAGE[it.stage];
   const lp = useLongPress(() => onInfo(it.id));
   const time = timeText(it);
@@ -83,14 +125,14 @@ function Block({ it, on, live, theme, start, end, reverse, onToggle, onInfo }: {
   const b2bFaces = !!b2b && (theme === "minimal" || theme === "lock" || theme === "term");
   // 듀오톤 블록: 누끼가 있으면 누끼, 없으면 이중톤 사진
   const cut = theme === "duo" && !cutFailed ? (b2b ? b2b.cut : cutSrc(FACE, it.id)) : null;
-  const photo = (!!src || !!b2b) && !failed && (it.e - it.s) * PPM >= 64;
+  const photo = (!!src || !!b2b) && !failed && (it.e - it.s) * ppm >= 64;
   // 가장 긴 단어 글자 수: 긴 이름(MINIMONSTER 등)이 단어 중간에서 끊기지 않게 글자를 줄이는 데 쓴다
   const longest = Math.max(...it.en.split(/\s+/).map((w) => w.length));
   return (
     <div
       data-id={it.id}
       className={"blk" + (on ? " on" : "") + (photo ? " ph" : "") + (photo && b2b ? " b2b" + (b2bFaces ? " b2b-faces" : "") : "") + (it.en.length > 16 ? " long" : "")}
-      style={{ ...toneVars(it.stage), "--len": longest, top: (reverse ? end - it.e : it.s - start) * PPM + 1 + "px", height: (it.e - it.s) * PPM - 2 + "px" } as CSSProperties}
+      style={{ ...toneVars(it.stage), "--len": longest, top: (reverse ? end - it.e : it.s - start) * ppm + 1 + "px", height: (it.e - it.s) * ppm - 2 + "px" } as CSSProperties}
     >
       <button
         type="button"
@@ -125,13 +167,13 @@ function Block({ it, on, live, theme, start, end, reverse, onToggle, onInfo }: {
             <span className="tm tm-top">{time}</span>
             <span className="cap">
               <span className="nm">{it.en}</span>
-              {it.genre && <span className="gn">{it.genre}</span>}
+              {genre && <GenreLine text={genre} inferred={it.genreConf === "inferred"} />}
             </span>
           </>
         ) : (
           <>
             <span className="nm">{it.en}</span>
-            {it.genre && <span className="gn">{it.genre}</span>}
+            {genre && <GenreLine text={genre} inferred={it.genreConf === "inferred"} />}
             <span className="tm">{time}</span>
           </>
         )}
@@ -157,6 +199,8 @@ export function EdcThPage() {
   const poster = usePoster();
   useMemo(() => setThemeSample(makeThemeSample(FACE, EDCTH_ITEMS, EDCTH_STAGES)), []);
   const [reverse, toggleReverse] = useReverse();
+  const [showGenre, toggleGenre] = useGenreToggle();
+  const ppm = showGenre ? PPM_GENRE : PPM;
   useFont(ANTON);
   const { sel, setSel, toggle } = useSelection(SLUG, VALID);
   const now = useNowKst();
@@ -306,7 +350,7 @@ export function EdcThPage() {
 
   const infoIt = info ? BYID[info] : null;
   // 거꾸로 보기에서는 표 맨 위가 END(00:30)라 정시 줄 무늬를 END 의 분만큼 내려 시각 글자와 맞춘다
-  const colStyle = { height: (END - START) * PPM, backgroundPositionY: reverse ? (END % 60) * PPM : 0 } as CSSProperties;
+  const colStyle = { height: (END - START) * ppm, backgroundPositionY: reverse ? (END % 60) * ppm : 0 } as CSSProperties;
   return (
     <>
       <div className={"wrap zon edth" + (cssSync && MANY ? " css-sync" : "")} style={FIT_STYLE} data-ct={ctheme} ref={root}>
@@ -363,6 +407,10 @@ export function EdcThPage() {
                 <button className="chip rev" type="button" aria-pressed={reverse} title={t("f.rev.hint")} onClick={toggleReverse}>
                   <span aria-hidden="true">↕</span> {t("f.rev.label")}
                 </button>
+                <button className="chip gn-chip" type="button" aria-pressed={showGenre} onClick={toggleGenre}>
+                  {showGenre && <span aria-hidden="true">✓ </span>}
+                  {t("tab.genre")}
+                </button>
                 <OfflineChip slug={SLUG} />
               </>
             }
@@ -398,10 +446,10 @@ export function EdcThPage() {
 
         <div className="zon-wrap at-start" ref={wrap}>
           <div className="zon-scroll" ref={scroller} onScroll={sync}>
-            <div className="grid zon-track" style={{ "--ppm": PPM + "px", "--n": EDCTH_STAGES.length } as CSSProperties}>
+            <div className="grid zon-track" style={{ "--ppm": ppm + "px", "--n": EDCTH_STAGES.length } as CSSProperties}>
               <div className="axis" style={colStyle}>
                 {hours.map((m) => (
-                  <span key={m} style={{ top: (reverse ? END - m : m - START) * PPM }}>
+                  <span key={m} style={{ top: (reverse ? END - m : m - START) * ppm }}>
                     {fmt(m)}
                   </span>
                 ))}
@@ -409,12 +457,12 @@ export function EdcThPage() {
               {EDCTH_STAGES.map((st) => (
                 <div key={st.key} className="col" data-stage={st.key} style={colStyle}>
                   {dayItems.filter((i) => i.stage === st.key).map((it) => (
-                    <Block key={it.id} it={it} on={sel.has(it.id)} live={isLive(it, DAY, now)} theme={ctheme} start={START} end={END} reverse={reverse} onToggle={toggle} onInfo={setInfo} />
+                    <Block key={it.id} it={it} on={sel.has(it.id)} live={isLive(it, DAY, now)} theme={ctheme} start={START} end={END} reverse={reverse} showGenre={showGenre} ppm={ppm} onToggle={toggle} onInfo={setInfo} />
                   ))}
                 </div>
               ))}
               {nowOn && (
-                <div className="zon-now" style={{ top: (reverse ? END - nowMin : nowMin - START) * PPM }} aria-hidden="true">
+                <div className="zon-now" style={{ top: (reverse ? END - nowMin : nowMin - START) * ppm }} aria-hidden="true">
                   <span>{t("f.edcth.now")}</span>
                 </div>
               )}
