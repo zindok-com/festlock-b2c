@@ -873,6 +873,9 @@ html[data-fest="edcth"] .sheet .art .g{color:var(--accent);font-weight:800}
 /* 타임테이블 (2026-12-13 시간표 발표 후): TML 표와 같은 구조, EDC 보라·라임 색 */
 html[data-fest="edcth"] .top-btn{background:#5a1a9e;color:#f5eeff;box-shadow:inset 0 0 0 2px rgba(200,255,58,.5)}
 .edth .axis,.edth .zon-corner{background:transparent}
+/* 시간축 30 → 36px: 폰에서 "00:00" 앞 글자가 스크롤 영역 왼쪽에 잘리던 것 (EdcThPage.tsx AXIS 와 같게) */
+.edth .zon-track{grid-template-columns:36px repeat(var(--n),var(--cw))}
+.edth .axis span{right:4px}
 .edth .axis span{color:rgba(245,238,255,.72)}
 .edth .col{background:repeating-linear-gradient(to bottom,transparent 0,transparent calc(var(--ppm) * 60 - 1px),rgba(245,238,255,.1) calc(var(--ppm) * 60 - 1px),rgba(245,238,255,.1) calc(var(--ppm) * 60))}
 .edth .head .b{color:#f5eeff}

@@ -32,6 +32,8 @@ const SLUG = "edc-thailand-2026";
 const FACE = "edcth";
 const POSTERS = [{ src: "/poster/edcth-key.webp", key: "f.posterKey" }];
 const PPM = 2.6;
+/** 왼쪽 시간축 너비 (fest.css .edth .zon-track 첫 칸과 같게). 30px 이면 "00:00" 같은 글자 앞이 잘려서 넓혔다 */
+const AXIS = 36;
 /** 날(day)마다 표가 시작·끝나는 시각. 시작은 정시로 내리고, 끝은 마지막 공연이 끝나는 시각 그대로 (매일 00:30 에 끝나서 01:00 까지 빈 칸이 생기지 않게) */
 const RANGE: Record<string, [number, number]> = Object.fromEntries(
   EDCTH_DAYS.map((d) => {
@@ -209,7 +211,7 @@ export function EdcThPage() {
     const g = scroller.current;
     if (!g) return;
     // 보이는 범위 = 시간축(30px) 오른쪽부터
-    const track = g.scrollWidth - 30, view = g.clientWidth - 30;
+    const track = g.scrollWidth - AXIS, view = g.clientWidth - AXIS;
     const d = dims.current;
     d.track = track;
     d.view = view;
