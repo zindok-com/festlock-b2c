@@ -43,7 +43,7 @@ const VALID = new Set(VAC_ITEMS.map((i) => i.id));
 const BYID = Object.fromEntries(VAC_ITEMS.map((i) => [i.id, i]));
 const STAGE = Object.fromEntries(VAC_STAGES.map((s) => [s.key, s]));
 const ANTON = "https://fonts.googleapis.com/css2?family=Anton&display=swap";
-const EXPORT_OPTS: ExportOpt[] = ["lock", "compact", "noPhoto"];
+const EXPORT_OPTS: ExportOpt[] = ["lock", "compact", "noPhoto", "rev"];
 const NUDGE_KEY = "fl:vac:nudge";
 /**
  * 무대가 이 수 이상이면 "옆으로 밀기 + 맨 위 무대 지도"를 쓴다 (docs/새-페스티벌-표준-지침.md 6번).
@@ -285,7 +285,7 @@ export function VacPage() {
   const nowOn = nowMin >= START && nowMin <= END;
 
   const render = useCallback(
-    async (ids: string[], { ratio, lock, compact, noPhoto, view: v, theme }: RenderOpt) => {
+    async (ids: string[], { ratio, lock, compact, noPhoto, view: v, theme, reverse }: RenderOpt) => {
       const view = v === "all" ? "all" : "ai";
       const day = VAC_DAYS.find((d) => d.id === ids[0]) ?? VAC_DAYS[0];
       const dItems = VAC_ITEMS.filter((i) => i.day === day.id);
@@ -295,7 +295,7 @@ export function VacPage() {
       const stageKeys = new Set(picked.map((i) => i.stage));
       const need = layout === "packed" ? picked : dItems.filter((i) => stageKeys.has(i.stage));
       const [, photos] = await Promise.all([ensureFonts(['400 40px "Anton"', ...(theme ? THEME_FONTS[theme]?.canvas ?? [] : [])]), noPhoto ? Promise.resolve(new Map()) : loadPhotos(FACE, need.map((i) => i.id))]);
-      return renderMulti({ look: VAC_LOOK, day, stages: VAC_STAGES, items: dItems, sel, photos, ratio, lock, compact, noPhoto, view, nameOf: (it) => it.en, photoOf: (it) => it.id, theme });
+      return renderMulti({ look: VAC_LOOK, day, stages: VAC_STAGES, items: dItems, sel, photos, ratio, lock, compact, noPhoto, view, nameOf: (it) => it.en, photoOf: (it) => it.id, theme, reverse });
     },
     [sel],
   );

@@ -58,6 +58,8 @@ export interface MultiOpt {
   photoOf: (it: FItem) => string | undefined;
   /** 카드 모양(테마). 없거나 "glass"면 기본 모양 */
   theme?: CardTheme;
+  /** 헤드라이너부터: 시간을 거꾸로 (늦은 공연이 맨 위) */
+  reverse?: boolean;
 }
 
 export type Plan =
@@ -319,6 +321,17 @@ function scale(segs: [number, number][], gy0: number, ppm: number) {
   };
 }
 
+/** 헤드라이너부터(reverse): 표 영역(top~bottom) 안에서 위아래를 뒤집어, 늦은 시각(헤드라이너)이 맨 위에 오게 한다 */
+function flipY(yOf: (t: number) => number, top: number, bottom: number, reverse?: boolean) {
+  return reverse ? (t: number) => top + bottom - yOf(t) : yOf;
+}
+
+/** 공연 칸의 화면 위치 [위 y, 높이]. 뒤집혀 있어도 위·높이로 돌려준다 */
+function span(yOf: (t: number) => number, s: number, e: number): [number, number] {
+  const a = yOf(s), b = yOf(e);
+  return [Math.min(a, b), Math.abs(b - a)];
+}
+
 /** 시간 줄 + 접힌 곳 표시 */
 function axis(ctx: CanvasRenderingContext2D, look: MultiLook, segs: [number, number][], yOf: (t: number) => number, x0: number, x1: number) {
   ctx.textBaseline = "middle";
@@ -339,7 +352,8 @@ function axis(ctx: CanvasRenderingContext2D, look: MultiLook, segs: [number, num
       ctx.fillText(fmt(m), x0 - 12, y);
     }
     if (k < segs.length - 1) {
-      const yb = yOf(s1) + BREAK / 2;
+      // 접힌 곳: 앞 구간 끝과 다음 구간 시작의 가운데 (뒤집혀 있어도 같다)
+      const yb = (yOf(s1) + yOf(segs[k + 1][0])) / 2;
       ctx.strokeStyle = hexA(look.fold, 0.4);
       ctx.setLineDash([8, 8]);
       ctx.beginPath();
@@ -374,7 +388,7 @@ function drawPacked(ctx: CanvasRenderingContext2D, o: MultiOpt, picked: FItem[],
   const mins = segs.reduce((t, g) => t + g[1] - g[0], 0);
   const gy0 = y0 + HEAD;
   const ppm = (y1 - gy0 - BREAK * (segs.length - 1)) / mins;
-  const yOf = scale(segs, gy0, ppm);
+  const yOf = flipY(scale(segs, gy0, ppm), gy0, y1, o.reverse);
   plan.lanes.forEach((st, k) => stageLabel(ctx, o.theme, o.look, st, xs + k * (colW + GAP), colW, y0 + 58));
   axis(ctx, o.look, segs, yOf, X0, X1);
   // 칸 안에서 무대가 바뀌는 곳에 무대 이름표 (끼워 넣은 무대가 시작될 때, 다시 원래 무대로 돌아올 때)
@@ -382,11 +396,15 @@ function drawPacked(ctx: CanvasRenderingContext2D, o: MultiOpt, picked: FItem[],
   for (const it of picked) {
     const k = plan.laneOf.get(it.id)!;
     const x = xs + k * (colW + GAP);
-    let y = yOf(it.s) + 2, h = yOf(it.e) - yOf(it.s) - 4;
-    const before = picked.filter((p) => p !== it && plan.laneOf.get(p.id) === k && p.e <= it.s).sort((a, b) => b.e - a.e);
+    const [top, hh] = span(yOf, it.s, it.e);
+    let y = top + 2, h = hh - 4;
+    // 같은 칸에서 화면상 바로 위에 있는 공연들 (보통: 먼저 끝난 공연, 헤드라이너부터: 나중에 시작하는 공연)
+    const before = picked
+      .filter((p) => p !== it && plan.laneOf.get(p.id) === k && (o.reverse ? p.s >= it.e : p.e <= it.s))
+      .sort((a, b) => (o.reverse ? a.s - b.s : b.e - a.e));
     const prevStage = before[0]?.stage ?? plan.lanes[k].key;
     if (prevStage !== it.stage) {
-      const prevEnd = Math.max(gy0, ...before.map((p) => yOf(p.e)));
+      const prevEnd = Math.max(gy0, ...before.map((p) => span(yOf, p.s, p.e).reduce((a, b) => a + b)));
       if (y - prevEnd >= LABEL + 6) stageLabel(ctx, o.theme, o.look, byKey[it.stage], x, colW, y - 12, o.look.labelBg);
       else {
         // 빈자리가 없으면 칸 위쪽을 이름표로 쓰고 공연 칸은 그만큼 아래로
@@ -416,12 +434,13 @@ function drawTextBands(ctx: CanvasRenderingContext2D, o: MultiOpt, picked: FItem
     const mins = segs.reduce((t, g) => t + g[1] - g[0], 0);
     const gy0 = by + HEAD;
     const ppm = (bandH - HEAD - BREAK * (segs.length - 1)) / mins;
-    const yOf = scale(segs, gy0, ppm);
+    const yOf = flipY(scale(segs, gy0, ppm), gy0, by + bandH, o.reverse);
     stages.forEach((st, k) => stageLabel(ctx, o.theme, o.look, st, xs + k * (colW + GAP), colW, by + 58));
     axis(ctx, o.look, segs, yOf, X0, X1);
     for (const it of list) {
       const k = stages.findIndex((s) => s.key === it.stage);
-      const y = yOf(it.s) + 2, h = yOf(it.e) - yOf(it.s) - 4;
+      const [top, hh] = span(yOf, it.s, it.e);
+      const y = top + 2, h = hh - 4;
       if (h > 8) drawBlock(ctx, o, stages[k], it, undefined, xs + k * (colW + GAP), y, colW, h);
     }
     by += bandH + gapY;
@@ -444,12 +463,13 @@ function drawFull(ctx: CanvasRenderingContext2D, o: MultiOpt, picked: FItem[], y
   const xs = X0 + (X1 - X0 - (colW * n + GAP * (n - 1))) / 2;
   const gy0 = y0 + HEAD;
   const ppm = (y1 - gy0) / (b - a);
+  const yOf = flipY((t: number) => gy0 + (t - a) * ppm, gy0, y1, o.reverse);
   stages.forEach((st, k) => stageLabel(ctx, o.theme, o.look, st, xs + k * (colW + GAP), colW, y0 + 58));
   // 시간 줄
   ctx.textBaseline = "middle";
   ctx.textAlign = "right";
   for (let m = Math.ceil(a / 60) * 60; m <= b; m += 60) {
-    const y = gy0 + (m - a) * ppm;
+    const y = yOf(m);
     ctx.strokeStyle = o.look.line;
     ctx.lineWidth = 1.5;
     ctx.beginPath();
@@ -466,8 +486,9 @@ function drawFull(ctx: CanvasRenderingContext2D, o: MultiOpt, picked: FItem[], y
     const k = stages.findIndex((s) => s.key === it.stage);
     const s0 = Math.max(it.s, a), e0 = Math.min(it.e, b);
     if (k < 0 || e0 <= s0) continue;
-    const h = (e0 - s0) * ppm - 4;
-    if (h > 8) drawBlock(ctx, o, byKey[it.stage], it, o.photos.get(o.photoOf(it) ?? ""), xs + k * (colW + GAP), gy0 + (s0 - a) * ppm + 2, colW, h, { on: o.sel.has(it.id), frame: true, minPhoto: 70 });
+    const [top, hh] = span(yOf, s0, e0);
+    const h = hh - 4;
+    if (h > 8) drawBlock(ctx, o, byKey[it.stage], it, o.photos.get(o.photoOf(it) ?? ""), xs + k * (colW + GAP), top + 2, colW, h,{ on: o.sel.has(it.id), frame: true, minPhoto: 70 });
   }
 }
 

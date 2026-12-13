@@ -43,7 +43,7 @@ const POSTERS = [
   { src: "/poster/zon-key.webp", key: "f.posterKey" },
   { src: "/poster/zon-timetable.webp", key: "f.posterTimetable" },
 ];
-const EXPORT_OPTS: ExportOpt[] = ["lock", "compact", "noPhoto"];
+const EXPORT_OPTS: ExportOpt[] = ["lock", "compact", "noPhoto", "rev"];
 const NUDGE_KEY = "fl:zon:nudge";
 /**
  * 무대가 이 수 이상이면 "옆으로 밀기 + 맨 위 무대 지도"를 쓴다 (docs/새-페스티벌-표준-지침.md 6번).
@@ -278,7 +278,7 @@ export function ZonPage() {
   const nowOn = nowMin >= START && nowMin <= END;
 
   const render = useCallback(
-    async (_ids: string[], { ratio, lock, compact, noPhoto, view: v, theme }: RenderOpt) => {
+    async (_ids: string[], { ratio, lock, compact, noPhoto, view: v, theme, reverse }: RenderOpt) => {
       const view = v === "all" ? "all" : "ai";
       const picked = ZON_ITEMS.filter((i) => sel.has(i.id));
       // 사진: 고른 공연만 그리는 모양이면 고른 공연 것만, 전체 표 모양이면 고른 무대의 모든 공연 것
@@ -286,7 +286,7 @@ export function ZonPage() {
       const stageKeys = new Set(picked.map((i) => i.stage));
       const need = layout === "packed" ? picked : ZON_ITEMS.filter((i) => stageKeys.has(i.stage));
       const [, photos] = await Promise.all([ensureFonts(['400 40px "Anton"', ...(theme ? THEME_FONTS[theme]?.canvas ?? [] : [])]), noPhoto ? Promise.resolve(new Map()) : loadPhotos(FACE, need.map((i) => i.id))]);
-      return renderMulti({ look: ZON_LOOK, day: DAY, stages: ZON_STAGES, items: ZON_ITEMS, sel, photos, ratio, lock, compact, noPhoto, view, nameOf: (it) => it.en, photoOf: (it) => it.id, theme });
+      return renderMulti({ look: ZON_LOOK, day: DAY, stages: ZON_STAGES, items: ZON_ITEMS, sel, photos, ratio, lock, compact, noPhoto, view, nameOf: (it) => it.en, photoOf: (it) => it.id, theme, reverse });
     },
     [sel],
   );

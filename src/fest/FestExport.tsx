@@ -27,10 +27,12 @@ export interface RenderOpt {
   view: string;
   /** 카드 모양(테마). 안 주면 기본 */
   theme?: CardTheme;
+  /** 헤드라이너부터: 늦은 공연(헤드라이너)이 맨 위에 오게 시간을 거꾸로 */
+  reverse: boolean;
 }
 
 /** 옵션 버튼 종류. 한 줄에 3개까지 들어간다 */
-export type ExportOpt = "lock" | "from" | "compact" | "noPhoto";
+export type ExportOpt = "lock" | "from" | "compact" | "noPhoto" | "rev";
 
 export interface Seg {
   id: string;
@@ -79,6 +81,7 @@ export function FestExport({ segs, pairLabel, initial, emptyText, isEmpty, rende
   const [lock, setLock] = useState(false);
   const [compact, setCompact] = useState(false);
   const [noPhoto, setNoPhoto] = useState(false);
+  const [reverse, setReverse] = useState(false);
   const [tab, setTab] = useState(views?.[0]?.id ?? "");
   /** 마지막으로 그린 그림의 정보 (모양·고른 수 등). 투표 기록에 쓴다 */
   const [meta, setMeta] = useState<Record<string, string>>({});
@@ -121,7 +124,7 @@ export function FestExport({ segs, pairLabel, initial, emptyText, isEmpty, rende
       setSrc(null);
       return;
     }
-    render(ids, { ratio, lock, compact, from: fromNow, layout, noPhoto, view: tab, theme }).then((cv) => {
+    render(ids, { ratio, lock, compact, from: fromNow, layout, noPhoto, view: tab, theme, reverse }).then((cv) => {
       if (!alive) return;
       cvRef.current = cv;
       setMeta({ ...cv.dataset } as Record<string, string>);
@@ -136,7 +139,7 @@ export function FestExport({ segs, pairLabel, initial, emptyText, isEmpty, rende
     };
     // ids는 idKey로 대신 비교
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [idKey, ratio, lock, compact, fromNow, layout, noPhoto, tab, empty, render, theme]);
+  }, [idKey, ratio, lock, compact, fromNow, layout, noPhoto, tab, empty, render, theme, reverse]);
 
   // 모양이 바뀌면 그 모양에 내가 던진 표를 다시 읽는다
   useEffect(() => {
@@ -333,6 +336,12 @@ export function FestExport({ segs, pairLabel, initial, emptyText, isEmpty, rende
               <button type="button" aria-pressed={noPhoto} onClick={() => setNoPhoto((v) => !v)}>
                 {noPhoto && <span aria-hidden="true">✓ </span>}
                 {t("f.exp.noPhoto")}
+              </button>
+            )}
+            {opts.includes("rev") && (
+              <button type="button" aria-pressed={reverse} onClick={() => setReverse((v) => !v)}>
+                {reverse && <span aria-hidden="true">✓ </span>}
+                {t("f.exp.rev")}
               </button>
             )}
           </div>

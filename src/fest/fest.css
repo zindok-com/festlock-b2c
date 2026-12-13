@@ -906,3 +906,5 @@ html[data-fest="edcth"] .top-btn{background:#5a1a9e;color:#f5eeff;box-shadow:ins
 .edl-nm{font:800 12.5px/1.2 "Rubik","Noto Sans KR",sans-serif;letter-spacing:.01em;word-break:break-word;overflow-wrap:anywhere}
 .edl-tag{font:700 9.5px/1.2 "Rubik",sans-serif;color:var(--tx2);letter-spacing:.03em}
 @media (prefers-reduced-motion:reduce){.edl-card,.edl-ph img{transition:none}.edl-card:active{transform:none}}
+/* 이미지 옵션이 4개(헤드라이너부터 포함)면 한 줄에 다 안 들어가서 2×2 로 놓는다 */
+.fx-card .seg.opts:has(> :nth-child(4)){display:grid;grid-template-columns:1fr 1fr}
